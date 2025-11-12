@@ -1,0 +1,17 @@
+{
+  "name": "Hajj & Umrah Travel Hub",
+  "short_name": "Hajj Hub",
+  "description": "Платформа для сравнения и выбора туров на Умру и Хадж",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffd700",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+

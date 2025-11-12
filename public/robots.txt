@@ -1,0 +1,11 @@
+# Robots.txt для Hajj & Umrah Travel Hub
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://hajjumrahhub.com/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
+

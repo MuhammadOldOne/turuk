@@ -1,0 +1,125 @@
+{
+  "description": "Пример реальных данных с сервера вашего друга",
+  "endpoint": "https://www.arsen00531.ru/umra",
+  "total_tours": "~300+",
+  "examples": [
+    {
+      "comment": "Пример 1: Бюджетный тур 'Всё включено'",
+      "data": {
+        "id": 1,
+        "city": "Москва",
+        "programType": "Всё включено",
+        "dateFrom": "2025-10-30",
+        "dateTo": "2025-11-09",
+        "durationDays": 10,
+        "placeAll": 28,
+        "placeFree": null,
+        "hotelStars": "3.5",
+        "foodInfo": "Упрощённый шведский стол",
+        "beforeMosqueInfo": "до 3 км.",
+        "priceDollarOld": "1595.00",
+        "priceDollarNew": "1495.00",
+        "priceRubleOld": "139403.00",
+        "priceRubleNew": "130663.00",
+        "createdAt": "2025-11-10T19:42:45.851Z",
+        "updatedAt": "2025-11-10T19:42:45.851Z"
+      }
+    },
+    {
+      "comment": "Пример 2: Комфорт класс с информацией о свободных местах",
+      "data": {
+        "id": 9,
+        "city": "Москва",
+        "programType": "Комфорт",
+        "dateFrom": "2025-11-20",
+        "dateTo": "2025-11-30",
+        "durationDays": 10,
+        "placeAll": 36,
+        "placeFree": 3,
+        "hotelStars": "3.5",
+        "foodInfo": "Шведский стол",
+        "beforeMosqueInfo": "900 м",
+        "priceDollarOld": "1695.00",
+        "priceDollarNew": "1595.00",
+        "priceRubleOld": "148143.00",
+        "priceRubleNew": "139403.00",
+        "createdAt": "2025-11-10T19:42:45.962Z",
+        "updatedAt": "2025-11-10T19:42:45.962Z"
+      }
+    },
+    {
+      "comment": "Пример 3: Люкс класс с отелем на первой линии",
+      "data": {
+        "id": 11,
+        "city": "Москва",
+        "programType": "Люкс",
+        "dateFrom": "2025-11-20",
+        "dateTo": "2025-11-30",
+        "durationDays": 10,
+        "placeAll": 36,
+        "placeFree": 3,
+        "hotelStars": "5.0",
+        "foodInfo": "Шведский стол",
+        "beforeMosqueInfo": "Первая линия",
+        "priceDollarOld": "2495.00",
+        "priceDollarNew": "2395.00",
+        "priceRubleOld": "218063.00",
+        "priceRubleNew": "209323.00",
+        "createdAt": "2025-11-10T19:42:45.979Z",
+        "updatedAt": "2025-11-10T19:42:45.979Z"
+      }
+    },
+    {
+      "comment": "Пример 4: Премиум тур с 5* отелем",
+      "data": {
+        "id": 10,
+        "city": "Москва",
+        "programType": "Премиум",
+        "dateFrom": "2025-11-20",
+        "dateTo": "2025-11-30",
+        "durationDays": 10,
+        "placeAll": 36,
+        "placeFree": 3,
+        "hotelStars": "5.0",
+        "foodInfo": "Шведский стол",
+        "beforeMosqueInfo": "400 м.",
+        "priceDollarOld": "2075.00",
+        "priceDollarNew": "1975.00",
+        "priceRubleOld": "181355.00",
+        "priceRubleNew": "172615.00",
+        "createdAt": "2025-11-10T19:42:45.971Z",
+        "updatedAt": "2025-11-10T19:42:45.971Z"
+      }
+    },
+    {
+      "comment": "Пример 5: СТАНДАРТ без питания",
+      "data": {
+        "id": 316,
+        "city": "Москва",
+        "programType": "СТАНДАРТ",
+        "dateFrom": "2026-04-02",
+        "dateTo": "2026-04-12",
+        "durationDays": 10,
+        "placeAll": 1,
+        "placeFree": 1,
+        "hotelStars": "3.0",
+        "foodInfo": "не входит",
+        "beforeMosqueInfo": "1100м от мечети аль-Харам, 300м от мечети Пророка",
+        "priceDollarOld": "1240.00",
+        "priceDollarNew": "1190.00",
+        "priceRubleOld": null,
+        "priceRubleNew": "101507.00",
+        "createdAt": "2025-11-11T21:17:25.998Z",
+        "updatedAt": "2025-11-11T21:17:25.998Z"
+      }
+    }
+  ],
+  "key_observations": {
+    "prices": "Все цены - строки, нужна конвертация в число",
+    "nulls": "placeFree и priceRubleOld могут быть null",
+    "dates": "Даты в ISO формате YYYY-MM-DD",
+    "stars": "hotelStars - строка, может быть дробным (3.5)",
+    "variety": "Разные типы программ и уровни цен"
+  }
+}
+
